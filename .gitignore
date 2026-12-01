@@ -1,0 +1,18 @@
+# Local/server data
+config/*.local.php
+.env
+.env.*
+*.log
+
+# Uploaded attendance photos
+uploads/attendance_photos/*
+!uploads/attendance_photos/.gitkeep
+
+# Debug/reset tools
+debug_login.php
+debug_reset.php
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
